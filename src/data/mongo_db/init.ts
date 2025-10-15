@@ -28,8 +28,7 @@ export class MongoDatabase {
 
             console.log("Connected to MongoDB");
         } catch (error) {
-            console.log(error);
-            
+
             this.logRepository.saveLog(new LogEntity({ message: String(error), level: LogSeverityLevel.HIGH, createdAt: new Date(), origin: "data/mongo/init" }));
             
             throw new Error("Error connecting to MongoDB");

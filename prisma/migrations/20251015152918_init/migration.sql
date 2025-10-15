@@ -1,5 +1,5 @@
 -- CreateEnum
-CREATE TYPE "SeverityLevel" AS ENUM ('LOW', 'MEDIUM', 'HIGH');
+CREATE TYPE "SeverityLevel" AS ENUM ('low', 'medium', 'high');
 
 -- CreateTable
 CREATE TABLE "logs" (
